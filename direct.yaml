@@ -3,3 +3,18 @@ payload:
   - DOMAIN-KEYWORD,youtube
   - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,feishu.cn
+
+  # --- Tailscale：TUN 模式下必须直连 ---
+  - DOMAIN-SUFFIX,tailscale.com        # 控制面 + DERP 中继
+  - DOMAIN-SUFFIX,ts.net               # MagicDNS 域名
+  - IP-CIDR,100.64.0.0/10,no-resolve   # Tailscale 虚拟网段
+  - IP-CIDR6,fd7a:115c:a1e0::/48,no-resolve
+  - PROCESS-NAME,tailscaled.exe        # 打洞用的 UDP 由这个进程发出
+
+  # --- 局域网：家里和校园都覆盖 ---
+  - IP-CIDR,192.168.0.0/16,no-resolve
+  - IP-CIDR,10.0.0.0/8,no-resolve
+  - IP-CIDR,172.16.0.0/12,no-resolve
+
+  # --- 你还在用的远程工具（按需保留）---
+  - PROCESS-NAME,RustDesk.exe
