@@ -1,6 +1,5 @@
 # Rules that always use DIRECT, matching the existing personal overrides.
 payload:
-  - DOMAIN-SUFFIX,tripo3d.ai
   - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,feishu.cn
 
