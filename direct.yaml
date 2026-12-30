@@ -5,6 +5,7 @@ payload:
 
   # --- Tailscale：TUN 模式下必须直连 ---
   - DOMAIN-SUFFIX,tailscale.com        # 控制面 + DERP 中继
+  - DOMAIN-SUFFIX,tailscale.io         # Tailscale 部分认证/中继域名
   - DOMAIN-SUFFIX,ts.net               # MagicDNS 域名
   - IP-CIDR,100.64.0.0/10,no-resolve   # Tailscale 虚拟网段
   - IP-CIDR6,fd7a:115c:a1e0::/48,no-resolve
